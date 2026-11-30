@@ -1,0 +1,4 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite the NCBI data accessions and acknowledge the project contributors."
+title: "E. coli K-12 Genome Variation Analysis"
+type: software

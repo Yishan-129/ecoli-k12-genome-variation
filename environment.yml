@@ -1,0 +1,16 @@
+name: ecoli-variation
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - fastqc
+  - bwa
+  - samtools
+  - gatk4
+  - bcftools
+  - htslib
+  - biopython
+  - pandas
+  - matplotlib
